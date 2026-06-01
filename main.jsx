@@ -185,7 +185,7 @@ function ParentReviewForm() {
         <div className="grid two">
           <label className="field">
             <span>お子さまの名前 任意</span>
-            <input value={childName} onChange={(e) => setChildName(e.target.value)} placeholder="例：なな" />
+            <input value={childName} onChange={(e) => setChildName(e.target.value)} placeholder="例：さわこ" />
           </label>
           <label className="field">
             <span>保護者名 任意</span>
@@ -422,8 +422,8 @@ function App() {
         <motion.header initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="top-card">
           <div className="brand-block">
             <div className="brand-pill"><Sparkles size={18} /> Sowers Sports Club</div>
-            <h1>練習レビューアプリ</h1>
-            <p>保護者は参加日と競技を選んで1〜5点レビュー。管理者はログイン後だけ、練習ごとの個別評価と平均評価を確認できます。</p>
+            <h1>練習の感想を聞かせてください</h1>
+            <p>いただいた感想はスタッフ間で共有し、今後の活動の参考にさせていただきます！</p>
           </div>
           <div className="nav-buttons">
             <button className={!isAdminPath ? 'active parent' : ''} onClick={() => navigate('/review')}>保護者画面</button>
